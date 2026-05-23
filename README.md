@@ -1,6 +1,6 @@
 # 🚀 NavSecure 
 
-An Augmented Reality (AR) based web application designed for seamless campus navigation and real-time information tracking at GLA University.
+An Augmented Reality (AR) based web application designed for seamless campus navigation and real-time information tracking of a college campus.
 
 ## 🌐 Live Project
 > 🔴 **Check out the live frontend here:** [navsecure.netlify.app](https://navsecure.netlify.app/)
@@ -27,4 +27,4 @@ Navigating a sprawling college campus can be overwhelming for freshmen, visitors
 
 ## 👤 Author
 - **Yashashvi Gupta** - [@yashashvigupta16](https://github.com/yashashvigupta16)
-- Beginner Developer | Student at GLA University
+- Beginner Developer 
